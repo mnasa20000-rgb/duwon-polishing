@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mnasa20000-rgb.github.io/duwon-polishing/sitemap.xml
